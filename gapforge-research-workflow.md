@@ -11,7 +11,6 @@ metadata:
   author: Hassan
   version: "1.0.0"
   derived_from:
-    - "saadhs-research-workflow v1.3.0 by Saadh (GitHub: SaadhJawwadh)"
     - "hassan-research-workflow v2.1.0"
 ---
 
